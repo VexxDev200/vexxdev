@@ -1,12 +1,9 @@
 # vexxdev
 
-Статический сайт на [GitHub Pages](https://pages.github.com/).
+Статическая копия фронтенда [mpthree.fun](https://mpthree.fun) (saveweb2zip), развёрнутая на GitHub Pages.
 
-- **Локально:** открой `index.html` в браузере или подними любой static server.
-- **Деплой:** push в `main` — Pages обновляется автоматически.
+**URL:** https://vexxdev200.github.io/vexxdev/
 
-## Структура
+Локально: `index.html` с `<base href="/vexxdev/">` — для проверки лучше поднять static server из корня репозитория.
 
-- `index.html` — разметка
-- `css/style.css` — базовые стили (скелет под дизайн)
-- `js/main.js` — мелочи
+> Бэкенд (`/v1/…`) в оригинале на сервере mpthree.fun. На GitHub Pages без прокси API (логин, скачивание, оплата) с другого домена, скорее всего, не заработают из‑за CORS — остаётся UI и статика.

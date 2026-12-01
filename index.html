@@ -1,84 +1,30 @@
-<!DOCTYPE html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="VexxDev — portfolio and projects." />
-    <title>VexxDev</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <base href="/vexxdev/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mpthree</title>
+    <meta name="description" content="Mpthree is a desktop music player for Windows and Linux, coming soon. Search music online, add your own files and keep it all in one library.">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#050505">
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="apple-touch-icon" href="images/icon.png">
+    <link rel="preload" href="fonts/sf-pro-text-regular.woff2" as="font" type="font/woff2" crossorigin="">
+    <link rel="preload" href="fonts/sf-pro-display-semibold.woff2" as="font" type="font/woff2" crossorigin="">
+  <script defer="" src="js/lib-react.a7fb6949.js"></script><script defer="" src="js/i.0d134de2.js"></script><script defer="" src="js/index.4bea5cd0.js"></script><link href="css/index.474e0c7a.css" rel="stylesheet"></head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
-    <header class="site-header">
-      <a class="logo" href="./">vexx<span>dev</span></a>
-      <nav class="nav" aria-label="Основное">
-        <a href="#about">О себе</a>
-        <a href="#work">Работы</a>
-        <a href="#contact">Контакт</a>
-      </nav>
-    </header>
+    <div id="root"></div>
+    <script>
+      (function () {
+        var redirect = sessionStorage.getItem("spa-redirect");
+        if (!redirect) return;
+        sessionStorage.removeItem("spa-redirect");
+        try {
+          var path = new URL(redirect).pathname.replace(/^\/vexxdev/, "") || "/";
+          if (path !== window.location.pathname.replace(/^\/vexxdev/, "")) {
+            window.history.replaceState(null, "", path + new URL(redirect).search + new URL(redirect).hash);
+          }
+        } catch (e) {}
+      })();
+    </script>
 
-    <main>
-      <section class="hero" id="top">
-        <p class="eyebrow">GitHub Pages · скелет под дизайн</p>
-        <h1>Строим <em>vexxdev</em></h1>
-        <p class="lead">
-          Минимальная заготовка: репозиторий на GitHub, автодеплой с ветки
-          <code>main</code>. Дальше займёмся визуалом и контентом.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/VexxDev200/vexxdev" target="_blank" rel="noopener noreferrer">Репозиторий</a>
-          <a class="btn btn-ghost" href="#about">Далее</a>
-        </div>
-      </section>
-
-      <section class="block" id="about">
-        <h2>О себе</h2>
-        <p class="muted">
-          Блок-заглушка. Сюда пойдёт текст, стек и ссылки — после того как
-          зафиксируем дизайн.
-        </p>
-      </section>
-
-      <section class="block" id="work">
-        <h2>Работы</h2>
-        <ul class="card-grid">
-          <li class="card">
-            <span class="card-tag">Скоро</span>
-            <h3>Проект 01</h3>
-            <p>Описание появится в следующей итерации.</p>
-          </li>
-          <li class="card">
-            <span class="card-tag">Скоро</span>
-            <h3>Проект 02</h3>
-            <p>Описание появится в следующей итерации.</p>
-          </li>
-          <li class="card">
-            <span class="card-tag">Скоро</span>
-            <h3>Проект 03</h3>
-            <p>Описание появится в следующей итерации.</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="block" id="contact">
-        <h2>Контакт</h2>
-        <p class="muted">
-          Здесь будет форма или ссылки на соцсети / Discord / почту.
-        </p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>© <span id="year"></span> vexxdev</p>
-    </footer>
-
-    <script src="js/main.js"></script>
-  </body>
-</html>
+</body></html>
