@@ -3,8 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <title>vexxdev</title>
-    <meta http-equiv="refresh" content="0; url=/vexxdev/" />
-    <script>location.replace("/vexxdev/");</script>
+    <script>
+      var home =
+        location.host === "vexxdev.github.io" ? "/" : "/vexxdev/";
+      location.replace(home);
+    </script>
   </head>
   <body></body>
 </html>
