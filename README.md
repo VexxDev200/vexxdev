@@ -1,10 +1,7 @@
 # vexxdev
 
-Сайт на **VexxDev200**.
+**URL:** https://vexxdev200.github.io/vexxdev/
 
-| Адрес | Назначение |
-|-------|------------|
-| https://vexxdev200.github.io/ | основной (user Pages) |
-| https://vexxdev200.github.io/vexxdev/ | зеркало из репо `vexxdev` |
+Аккаунт: **VexxDev200**, репо: `vexxdev`.
 
-Если видишь старый Mpthree — **Ctrl+Shift+R** или сброс кэша для `github.io`.
+Если видишь старую страницу Mpthree (404 «Страница не найдена») — это кэш браузера: **Ctrl+Shift+R** или очистка данных для `*.github.io`.
