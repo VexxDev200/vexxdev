@@ -1,7 +1,10 @@
 # vexxdev
 
-Личный сайт на GitHub Pages (аккаунт **VexxDev200**).
+Сайт на **VexxDev200**.
 
-**URL:** https://vexxdev200.github.io/vexxdev/
+| Адрес | Назначение |
+|-------|------------|
+| https://vexxdev200.github.io/ | основной (user Pages) |
+| https://vexxdev200.github.io/vexxdev/ | зеркало из репо `vexxdev` |
 
-Стек: статический HTML/CSS, шрифты в `fonts/`.
+Если видишь старый Mpthree — **Ctrl+Shift+R** или сброс кэша для `github.io`.
