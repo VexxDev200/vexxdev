@@ -2,7 +2,16 @@
 <html lang="ru">
   <head>
     <meta charset="utf-8" />
-    <base href="/vexxdev/" />
+    <script>
+      (function () {
+        var h = location.hostname.toLowerCase();
+        var onGhProject =
+          h === "vexxdev200.github.io" && location.pathname.indexOf("/vexxdev") === 0;
+        var base = document.createElement("base");
+        base.href = onGhProject ? "/vexxdev/" : "./";
+        document.head.appendChild(base);
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>vexxdev</title>
     <meta
@@ -30,7 +39,7 @@
     <link href="css/index.474e0c7a.css" rel="stylesheet" />
     <script defer src="js/lib-react.a7fb6949.js"></script>
     <script defer src="js/i.0d134de2.js"></script>
-    <script defer src="js/index.4bea5cd0.js?v=4"></script>
+    <script defer src="js/index.4bea5cd0.js?v=5"></script>
   </head>
   <body>
     <div id="root"></div>
