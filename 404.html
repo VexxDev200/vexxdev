@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <title>vexxdev</title>
     <script>
-      var home = location.pathname.indexOf("/vexxdev") === 0 ? "/vexxdev/" : "/";
-      location.replace(home);
+      sessionStorage.setItem("spa-redirect", location.href);
+      location.replace("/vexxdev/");
     </script>
   </head>
   <body></body>
