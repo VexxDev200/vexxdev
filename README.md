@@ -1,9 +1,7 @@
 # vexxdev
 
-Личный сайт-визитка на GitHub Pages.
+Личный сайт на GitHub Pages (аккаунт **VexxDev200**).
 
-**Сейчас:** https://vexxdev200.github.io/vexxdev/
-
-**Корень vexxdev.github.io:** нужен репо `vexxdev/vexxdev.github.io` — см. `DEPLOY-vexxdev-github-io.md`.
+**URL:** https://vexxdev200.github.io/vexxdev/
 
 Стек: статический HTML/CSS, шрифты в `fonts/`.
