@@ -1,30 +1,144 @@
-<!DOCTYPE html><html lang="en"><head>
-    <meta charset="utf-8">
-    <base href="/vexxdev/">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mpthree</title>
-    <meta name="description" content="Mpthree is a desktop music player for Windows and Linux, coming soon. Search music online, add your own files and keep it all in one library.">
-    <meta name="color-scheme" content="dark">
-    <meta name="theme-color" content="#050505">
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <link rel="apple-touch-icon" href="images/icon.png">
-    <link rel="preload" href="fonts/sf-pro-text-regular.woff2" as="font" type="font/woff2" crossorigin="">
-    <link rel="preload" href="fonts/sf-pro-display-semibold.woff2" as="font" type="font/woff2" crossorigin="">
-  <script defer="" src="js/lib-react.a7fb6949.js"></script><script defer="" src="js/i.0d134de2.js"></script><script defer="" src="js/index.4bea5cd0.js"></script><link href="css/index.474e0c7a.css" rel="stylesheet"></head>
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <base href="/vexxdev/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>vexxdev — разработчик</title>
+    <meta
+      name="description"
+      content="vexxdev — разработка на Python, Java, C#, C. Discord-боты и тулзы, реверс приложений и кастомные решения."
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" type="image/png" href="images/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
   <body>
-    <div id="root"></div>
-    <script>
-      (function () {
-        var redirect = sessionStorage.getItem("spa-redirect");
-        if (!redirect) return;
-        sessionStorage.removeItem("spa-redirect");
-        try {
-          var path = new URL(redirect).pathname.replace(/^\/vexxdev/, "") || "/";
-          if (path !== window.location.pathname.replace(/^\/vexxdev/, "")) {
-            window.history.replaceState(null, "", path + new URL(redirect).search + new URL(redirect).hash);
-          }
-        } catch (e) {}
-      })();
-    </script>
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="brand" href="./">vexx<span>dev</span></a>
+        <nav class="nav" aria-label="Навигация">
+          <a href="#stack">Стек</a>
+          <a href="#work">Чем занимаюсь</a>
+          <a href="#projects">Проекты</a>
+          <a href="#contact">Контакт</a>
+        </nav>
+      </div>
+    </header>
 
-</body></html>
+    <main class="shell">
+      <section class="hero" id="top">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> open for interesting tasks</p>
+        <h1>Привет, я <em>vexxdev</em></h1>
+        <p class="lead">
+          Разработчик на <strong>Python</strong>, <strong>Java</strong>,
+          <strong>C#</strong> и <strong>C</strong>. Делаю Discord-ботов и
+          тулзы, копаюсь в приложениях (реверс), собираю автоматизацию и
+          кастомные инструменты под задачу — и многое другое по ходу.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/VexxDev200" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-ghost" href="#contact">Связаться</a>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <h2>Стек</h2>
+        <p class="section-intro">Языки, с которыми работаю постоянно и под конкретные проекты.</p>
+        <div class="stack-row">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Java</span>
+          <span class="stack-pill">C#</span>
+          <span class="stack-pill">C</span>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <h2>Чем занимаюсь</h2>
+        <p class="section-intro">Фокус на практичных вещах: боты, утилиты, разбор чужого кода и свои доработки.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Discord-боты и тулзы</h3>
+            <p>
+              Кастомные боты под сервер: модерация, утилиты, интеграции, админки,
+              автоматизация рутины.
+            </p>
+            <div class="tags">
+              <span class="tag">discord.py</span>
+              <span class="tag">JDA / API</span>
+              <span class="tag">automation</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Реверс приложений</h3>
+            <p>
+              Разбор бинарей, клиентов и API: как устроено внутри, куда бить,
+              как вытащить нужное поведение или обойти ограничение.
+            </p>
+            <div class="tags">
+              <span class="tag">static / dynamic</span>
+              <span class="tag">protocols</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Скрипты и десктоп</h3>
+            <p>
+              Утилиты на Python и C#: парсеры, лаунчеры, внутренние тулзы,
+              мелкий софт под Windows — когда проще написать своё, чем искать.
+            </p>
+            <div class="tags">
+              <span class="tag">CLI</span>
+              <span class="tag">WinAPI</span>
+              <span class="tag">.NET</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <h2>Проекты</h2>
+        <p class="section-intro">Публичное и то, что можно показать — добавим сюда по мере апдейта дизайна.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>GitHub</h3>
+            <p>Репозитории с ботами, тулзами и экспериментами — <a href="https://github.com/VexxDev200" target="_blank" rel="noopener noreferrer">VexxDev200</a>.</p>
+          </article>
+          <article class="card">
+            <h3>Дальше по дизайну</h3>
+            <p>Следующий шаг — кейсы с скринами, стеком по каждому проекту и отдельный блок контактов.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <h2>Контакт</h2>
+        <div class="card contact-card">
+          <div>
+            <p class="section-intro" style="margin-bottom: 0.5rem">
+              Пиши в Discord или оставляй issue — ссылки подставим, когда зафиксируем финальный дизайн.
+            </p>
+            <ul class="list">
+              <li>Заказ бота или тулзы под твой сервер / задачу</li>
+              <li>Разбор приложения и прототип решения</li>
+              <li>Доработка существующего кода на Python, Java, C# или C</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/VexxDev200/vexxdev" target="_blank" rel="noopener noreferrer">Репозиторий сайта</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      <p>© <span id="year"></span> vexxdev · developer</p>
+    </footer>
+
+    <script src="js/site.js"></script>
+  </body>
+</html>
